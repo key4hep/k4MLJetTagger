@@ -147,7 +147,7 @@ private:
 
   std::unique_ptr<ONNXRuntime> m_onnx;                             ///< Pointer to the ONNX runtime object.
   std::vector<std::string> m_variablesNames;                       ///< List of input variable names.
-  ONNXRuntime::Tensor<long> m_inputShapes;                         ///< Tensor describing input shapes.
+  ONNXRuntime::Tensor<int64_t> m_inputShapes;                      ///< Tensor describing input shapes.
   std::vector<unsigned int> m_inputSizes;                          ///< List of input sizes for each dimension.
   std::unordered_map<std::string, PreprocessParams> m_prepInfoMap; ///< Map of preprocessing parameters.
   ONNXRuntime::Tensor<float> m_data;                               ///< Tensor for input data.

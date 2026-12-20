@@ -22,6 +22,7 @@
 // From: https://github.com/HEP-FCC/FCCAnalyses/tree/b9b84221837da8868158f5592b48a9af69f0f6e3/addons/ONNXRuntime
 // AI generated documentation
 
+#include <cstdint>
 #include <map>
 #include <memory>
 #include <string>
@@ -88,7 +89,7 @@ public:
    * @return A tensor containing the inference results.
    */
   template <typename T>
-  Tensor<T> run(Tensor<T>& input_tensor, const Tensor<long>& input_shape = {},
+  Tensor<T> run(Tensor<T>& input_tensor, const Tensor<int64_t>& input_shape = {},
                 unsigned long long batch_size = 1ull) const;
 
 private:
